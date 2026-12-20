@@ -415,7 +415,10 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-smofi-step-wise-momentum-fusion-for-split-federated-learning-on-heterogeneous-data-accepted-by-aaai-26",
           title: 'Our paper SMoFi: Step-wise Momentum fusion for Split Federated Learning on Heterogeneous Data...',
           description: "",
-          section: "News",},{id: "projects-project-1",
+          section: "News",},{id: "news-pyramidsfl-iclr-27",
+          title: "Our paper PyramidSFL: Resource-aware Split Federated Learning via Adaptive Model Splitting accepted by ICLR’27.",
+          description: "",
+          section: "News",handler: () => { window.location.href = "/news/announcement_8/"; },},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
           section: "Projects",handler: () => {
